@@ -1,0 +1,11 @@
+# Graphify local AST cache (regenerated locally at 0 token cost)
+graphify-out/
+
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
